@@ -1,0 +1,17 @@
+[
+    {
+        "directory": "/Users/dipro/Desktop/Quantum_Code/All Projects/OpenGL/CG_Project",
+        "file": "main.cpp",
+        "arguments": [
+            "/usr/bin/clang++",
+            "-std=c++17",
+            "-Wno-deprecated-declarations",
+            "-arch",
+            "arm64",
+            "-isysroot",
+            "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+            "-c",
+            "main.cpp"
+        ]
+    }
+]
